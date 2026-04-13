@@ -1,0 +1,14 @@
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/bin/Debug/net10.0/RomanNumerals
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/bin/Debug/net10.0/RomanNumerals.deps.json
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/bin/Debug/net10.0/RomanNumerals.runtimeconfig.json
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/bin/Debug/net10.0/RomanNumerals.dll
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/bin/Debug/net10.0/RomanNumerals.pdb
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/RomanNumerals.GeneratedMSBuildEditorConfig.editorconfig
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/RomanNumerals.AssemblyInfoInputs.cache
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/RomanNumerals.AssemblyInfo.cs
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/RomanNumerals.csproj.CoreCompileInputs.cache
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/RomanNumerals.dll
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/refint/RomanNumerals.dll
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/RomanNumerals.pdb
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/RomanNumerals.genruntimeconfig.cache
+/Users/mussa/Code review/Kata Review/Kata/RomanNumerals/obj/Debug/net10.0/ref/RomanNumerals.dll
